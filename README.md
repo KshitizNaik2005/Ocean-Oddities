@@ -117,12 +117,12 @@ OceanOddities provides an **AI-driven modular platform** that:
 
 ## 👥 Team CodeSpades
 
-- Oshan Khati (Team Leader)  
-- Arpita Soni  
-- Kshitiz Naik  
+- [**Kshitiz Naik**](https://github.com/KshitizNaik2005) 
+- [**Oshan Khati**](https://github.com/Oshankhati)   
+- [**Arpita Soni**](https://github.com/Arpitasoni24)  
+- [**Asmita Soni**](https://github.com/AsmitaSoni) 
 - Ambrish Kumar Acharya  
 - Dibya Shankar Sahu  
-- Asmita Soni  
 
 ---
 
